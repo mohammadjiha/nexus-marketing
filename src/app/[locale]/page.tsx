@@ -2,7 +2,6 @@ import { setRequestLocale } from "next-intl/server";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/sections/Hero";
-import { StatsStrip } from "@/sections/StatsStrip";
 import { FeaturesGrid } from "@/sections/FeaturesGrid";
 import { AudienceTabs } from "@/sections/AudienceTabs";
 import { DeepDiveAICoach } from "@/sections/DeepDiveAICoach";
@@ -26,7 +25,6 @@ export default async function Home({
       <Navbar />
       <main>
         <Hero />
-        <StatsStrip />
         <FeaturesGrid />
         <AudienceTabs />
         <DeepDiveAICoach />

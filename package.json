@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "build": "next build && node scripts/postbuild.mjs",
+    "start": "npx superstatic@9 out",
     "lint": "next lint"
   },
   "dependencies": {
@@ -14,13 +14,11 @@
     "lucide-react": "^0.408.0",
     "next": "^14.2.5",
     "next-intl": "^3.17.2",
-    "nodemailer": "^9.0.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@types/node": "^20.14.11",
-    "@types/nodemailer": "^8.0.1",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
     "autoprefixer": "^10.4.19",

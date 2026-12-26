@@ -56,8 +56,8 @@ export function DeepDiveWorkout() {
                 className="flex items-center justify-between py-3"
               >
                 <div className="flex items-center gap-3">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-line text-xs font-bold text-ink-2">
-                    {d.day.slice(0, 2)}
+                  <span className="flex h-8 w-20 items-center justify-center rounded-lg bg-line text-xs font-bold text-ink-2">
+                    {d.day}
                   </span>
                   <span className="text-sm font-semibold text-ink">{d.focus}</span>
                 </div>

@@ -5,13 +5,14 @@ import { motion } from "framer-motion";
 import { CheckCircle2, Clock, Mail } from "lucide-react";
 import { fadeUp, staggerContainer, viewportOnce } from "@/lib/motion";
 import { Link } from "@/i18n/navigation";
+import { CONTACT_EMAIL } from "@/lib/site";
+import { Email } from "@/components/ui/Email";
 import { Card } from "@/components/ui/Card";
 
 export function DeleteAccountView() {
   const t = useTranslations("legal");
   const td = useTranslations("legal.deleteAccount");
   const steps = td.raw("steps") as { title: string; body: string }[];
-  const email = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "hello@nexus-app.com";
 
   return (
     <section className="pb-24 pt-32 sm:pt-40">
@@ -74,13 +75,13 @@ export function DeleteAccountView() {
         <p className="mt-6 text-sm text-muted">{td("timeframe")}</p>
 
         <a
-          href={`mailto:${email}`}
+          href={`mailto:${CONTACT_EMAIL}`}
           className="mt-8 flex items-center gap-3 rounded-card border border-line bg-card p-5 shadow-soft transition-shadow hover:shadow-lift"
         >
           <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gradient text-white">
             <Mail size={18} />
           </span>
-          <p className="text-sm font-bold text-ink">{email}</p>
+          <p className="text-sm font-bold text-ink"><Email /></p>
         </a>
       </div>
     </section>

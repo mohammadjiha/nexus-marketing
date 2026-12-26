@@ -13,8 +13,6 @@ const config: Config = {
         card: "var(--card)",
         line: "var(--line)",
         blue: "var(--blue)",
-        "blue-dark": "var(--blue-dark)",
-        surface: "var(--black)",
       },
       backgroundImage: {
         "brand-gradient": "var(--gradient)",
