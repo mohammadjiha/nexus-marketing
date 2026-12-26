@@ -4,9 +4,10 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  images: {
-    formats: ["image/avif", "image/webp"],
-  },
+  // Plain HTML files, served by Firebase Hosting. See scripts/postbuild.mjs.
+  output: "export",
+  trailingSlash: true,
+  images: { unoptimized: true },
 };
 
 export default withNextIntl(nextConfig);

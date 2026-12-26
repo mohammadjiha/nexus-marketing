@@ -6,7 +6,7 @@ import { Camera, ScanLine } from "lucide-react";
 import { fadeUp, staggerContainer, viewportOnce } from "@/lib/motion";
 
 const macroBars = [
-  { key: "protein", value: 82, color: "#0A84FF" },
+  { key: "protein", value: 82, color: "#4F46E5" },
   { key: "carbs", value: 64, color: "#4ee0a1" },
   { key: "fats", value: 45, color: "#ffb454" },
 ] as const;

@@ -10,7 +10,7 @@
       "audience": "Who it's for",
       "howItWorks": "How it works",
       "faq": "FAQ",
-      "gallery": "App Gallery"
+      "support": "Support"
     },
     "cta": "Download App",
     "langToggle": "العربية",
@@ -20,34 +20,22 @@
     "eyebrow": "Fitness, powered by AI",
     "title": "Your next best self starts with a plan that gets you",
     "subtitle": "NEXUS unites an AI coach, personalized nutrition, camera-based workout tracking, and full gym management — in one polished app.",
-    "ctaPrimary": "Start Free Today",
-    "ctaSecondary": "Watch Video",
-    "appStore": "Download on App Store",
-    "googlePlay": "Get it on Google Play",
+    "ctaSecondary": "See the features",
     "stats": {
-      "diet": "90+ diet plans",
-      "exercises": "500+ exercises",
-      "rating": "4.9 user rating"
+      "diet": "90 ready diet plans",
+      "exercises": "500+ exercises"
     },
-    "badge1": "Live AI Analysis",
-    "badge2": "Synced to your watch",
-    "tryHint": "Tap below to try the app",
+    "tryHint": "From guest mode, with sample data",
     "tabs": {
-      "dashboard": "Dashboard",
+      "home": "Home",
       "workout": "Workout",
-      "exercises": "Exercise Library",
+      "exercises": "Library",
       "nutrition": "Nutrition",
       "coach": "AI Coach",
-      "community": "Community",
-      "rewards": "Rewards",
-      "shop": "Shop"
+      "smartGym": "Smart Gym",
+      "run": "Run",
+      "league": "League"
     }
-  },
-  "statsStrip": {
-    "countries": "Countries",
-    "gyms": "Gyms",
-    "members": "Active Members",
-    "exercises": "Logged Exercises"
   },
   "features": {
     "eyebrow": "Everything in one app",
@@ -57,42 +45,78 @@
       "aiCoach": {
         "title": "AI Coach",
         "description": "Live chat with an AI (Gemini) that analyzes your state and builds your plan automatically.",
-        "points": ["Real-time analysis", "Live mode during workouts", "Smart performance reports", "Human-coach chat"]
+        "points": [
+          "Real-time analysis",
+          "Live mode during workouts",
+          "Smart performance reports",
+          "Human-coach chat"
+        ]
       },
       "nutrition": {
         "title": "Smart Nutrition",
         "description": "Scan your food with the camera and get its nutrition breakdown instantly.",
-        "points": ["AI camera food-scanner", "90+ ready diet plans", "Supplement tracker", "Full nutrition history"]
+        "points": [
+          "AI camera food-scanner",
+          "90 ready diet plans",
+          "Supplement tracker",
+          "Full nutrition history"
+        ]
       },
       "workout": {
         "title": "Smart Workout",
         "description": "Track your motion and reps live via the camera during your session.",
-        "points": ["Camera motion & rep tracking", "Weekly Split Wizard", "500+ exercises", "Quick session logging"]
+        "points": [
+          "Camera motion & rep tracking",
+          "Weekly Split Wizard",
+          "500+ exercises",
+          "Quick session logging"
+        ]
       },
       "wearables": {
         "title": "Wearables",
         "description": "Connect your smartwatch and monitor your heart rate in one health dashboard.",
-        "points": ["Smartwatch connectivity", "Heart-rate monitoring", "Apple Health / Google Fit"]
+        "points": [
+          "Smartwatch connectivity",
+          "Heart-rate monitoring",
+          "Apple Health / Health Connect"
+        ]
       },
       "gamification": {
         "title": "Gamification",
-        "description": "Earn points and achievements with every goal you hit in the Gamma Club.",
-        "points": ["Points system", "Achievements & badges", "Friendly competition"]
+        "description": "Earn points and achievements with every goal you hit.",
+        "points": [
+          "Points system",
+          "Achievements & badges",
+          "Friendly competition"
+        ]
       },
       "shop": {
         "title": "NEXUS Shop",
         "description": "Supplements and sports products with full order tracking.",
-        "points": ["Curated products", "Order tracking", "Secure Stripe checkout"]
+        "points": [
+          "Curated products",
+          "Order tracking",
+          "Secure Stripe checkout"
+        ]
       },
       "community": {
         "title": "Community",
         "description": "A social feed connecting you with coaches and other members.",
-        "points": ["Engage with members", "Share achievements", "Coach support"]
+        "points": [
+          "Engage with members",
+          "Share achievements",
+          "Coach support"
+        ]
       },
       "gym": {
         "title": "Gym Management",
         "description": "A full dashboard to manage members, subscriptions, and financial reports.",
-        "points": ["Bulk import from Excel", "Subscription management", "Financial reports", "Coach management"]
+        "points": [
+          "Bulk import from Excel",
+          "Subscription management",
+          "Financial reports",
+          "Coach management"
+        ]
       }
     }
   },
@@ -145,7 +169,7 @@
     "nutrition": {
       "eyebrow": "Smart Nutrition",
       "title": "Scan your plate, know everything about it",
-      "description": "An AI camera food-scanner, 90+ ready diet plans, and customizable templates — everything you need to track nutrition without the hassle.",
+      "description": "An AI camera food-scanner, 90 ready diet plans, and customizable templates — everything you need to track nutrition without the hassle.",
       "macros": {
         "protein": "Protein",
         "carbs": "Carbs",
@@ -158,11 +182,26 @@
       "title": "Your weekly plan, built and tracked",
       "description": "The Split Wizard builds your weekly program, and camera-based motion tracking (ML Kit) corrects your form in real time.",
       "days": [
-        { "day": "Mon", "focus": "Chest & Triceps" },
-        { "day": "Tue", "focus": "Back & Biceps" },
-        { "day": "Wed", "focus": "Legs" },
-        { "day": "Thu", "focus": "Active Recovery" },
-        { "day": "Fri", "focus": "Shoulders & Core" }
+        {
+          "day": "Mon",
+          "focus": "Chest & Triceps"
+        },
+        {
+          "day": "Tue",
+          "focus": "Back & Biceps"
+        },
+        {
+          "day": "Wed",
+          "focus": "Legs"
+        },
+        {
+          "day": "Thu",
+          "focus": "Active Recovery"
+        },
+        {
+          "day": "Fri",
+          "focus": "Shoulders & Core"
+        }
       ]
     }
   },
@@ -170,29 +209,57 @@
     "eyebrow": "How it works",
     "title": "Four steps, and you're in",
     "steps": [
-      { "title": "Download the app", "description": "Get NEXUS from the App Store or Google Play." },
-      { "title": "Set your goal", "description": "Tell us your goal: muscle, weight loss, or performance." },
-      { "title": "Get your plan", "description": "The AI coach builds a personalized workout & nutrition plan." },
-      { "title": "Track & progress", "description": "Log your progress daily and get continuous smart adjustments." }
+      {
+        "title": "Download the app",
+        "description": "Get NEXUS for iPhone from the App Store."
+      },
+      {
+        "title": "Set your goal",
+        "description": "Tell us your goal: muscle, weight loss, or performance."
+      },
+      {
+        "title": "Get your plan",
+        "description": "The AI coach builds a personalized workout & nutrition plan."
+      },
+      {
+        "title": "Track & progress",
+        "description": "Log your progress daily and get continuous smart adjustments."
+      }
     ]
   },
   "faq": {
     "eyebrow": "FAQ",
     "title": "Everything you need to know",
     "items": [
-      { "q": "Is NEXUS available on iOS and Android?", "a": "Yes, NEXUS is available on both platforms with full feature parity." },
-      { "q": "How does the AI Coach work?", "a": "It uses Google Gemini to analyze your data and build workout & nutrition plans that adapt weekly." },
-      { "q": "Can I use it as a coach for multiple clients?", "a": "Yes, the Pro and Gym plans let you build plans and monitor clients in real time." },
-      { "q": "Does it support smartwatches?", "a": "Yes, it integrates with Apple Health, Google Fit, and most popular wearables." },
-      { "q": "How does gym management work?", "a": "A full dashboard for bulk player import, subscriptions, coaches, and financial reports." },
-      { "q": "Is my data secure?", "a": "All payments run through Stripe, and your data is protected to the highest security standards." }
+      {
+        "q": "Which devices does NEXUS work on?",
+        "a": "NEXUS is available for iPhone on the App Store. The Android version is coming to Google Play."
+      },
+      {
+        "q": "How does the AI Coach work?",
+        "a": "It uses Google Gemini to analyze your data and build workout & nutrition plans that adapt weekly."
+      },
+      {
+        "q": "Can I use it as a coach for multiple clients?",
+        "a": "Yes, a coach account lets you build plans and follow your clients in real time."
+      },
+      {
+        "q": "Does it support smartwatches?",
+        "a": "Yes, through Apple Health on iPhone and Health Connect on Android."
+      },
+      {
+        "q": "How does gym management work?",
+        "a": "A full dashboard for bulk player import, subscriptions, coaches, and financial reports."
+      },
+      {
+        "q": "Is my data secure?",
+        "a": "Card payments run through Stripe and we never store card numbers. The privacy policy has the full details."
+      }
     ]
   },
   "ctaBand": {
     "title": "Your next best self starts today",
-    "subtitle": "Join thousands of trainees, coaches, and gyms on NEXUS.",
-    "appStore": "Download on App Store",
-    "googlePlay": "Get it on Google Play"
+    "subtitle": "One app for trainees, coaches, and gyms."
   },
   "contact": {
     "eyebrow": "Contact",
@@ -200,89 +267,12 @@
     "subtitle": "Our team replies within one business day.",
     "email": "Email",
     "whatsapp": "WhatsApp",
-    "social": "Follow us",
-    "form": {
-      "name": "Name",
-      "email": "Email",
-      "message": "Message",
-      "submit": "Send Message",
-      "success": "Thank you! Your message has been received — we'll reply soon.",
-      "error": "Something went wrong. Please try again."
-    }
-  },
-  "gallery": {
-    "metaTitle": "App Gallery — NEXUS",
-    "metaDescription": "A gallery of real screens from the NEXUS app, organized by user type: players, coaches, and gym owners.",
-    "eyebrow": "Real screens",
-    "title": "See NEXUS from the inside",
-    "subtitle": "Actual screens from the app — organized by each user experience.",
-    "back": "Back to home",
-    "categories": {
-      "players": "Player Interface",
-      "coaches": "Coach Interface",
-      "gyms": "Gym Interface"
-    },
-    "comingSoon": "Screens for this section are on the way — coming soon.",
-    "closeLightbox": "Close",
-    "prevImage": "Previous image",
-    "nextImage": "Next image"
+    "support": "Help",
+    "supportCta": "Open the support page"
   },
   "legal": {
     "back": "Back to home",
     "updated": "Last updated: {date}",
-    "privacy": {
-      "metaTitle": "Privacy Policy — NEXUS",
-      "metaDescription": "How the NEXUS app collects, uses, and protects your data.",
-      "eyebrow": "Legal",
-      "title": "Privacy Policy",
-      "intro": "At NEXUS, we take your privacy seriously. This page explains what information we collect, how we use it, and when we share it.",
-      "sections": [
-        {
-          "heading": "Information We Collect",
-          "body": "We collect account details (name, email, phone number), fitness data (workouts, weight, body measurements, nutrition plans, and \u2014 with your permission \u2014 your step count and other health readings; see the next section), usage data (how you interact with the app), and payment data — processed entirely through Stripe; we never store your card numbers on our servers."
-        },
-        {
-          "heading": "Health and Fitness Data",
-          "body": "With your permission, NEXUS reads your daily step count \u2014 either from your phone's built-in motion sensor, or from Apple Health / Health Connect if you connect them. If you connect a watch or a health app, we may also read your heart rate, sleep, and active calories burned. This data is used only to show your own progress and to calculate your fitness score inside the app. We never sell it, never use it for advertising, and never share it with advertisers or data brokers. Your daily step totals are stored on your device and with your account so your charts survive reinstalling the app. You can revoke the motion or health permission at any time in your phone's settings \u2014 the rest of the app keeps working, and those figures simply stop updating. Deleting your account deletes this data with it."
-        },
-        {
-          "heading": "How We Use Your Information",
-          "body": "We use your data to provide and improve our services, personalize your AI Coach plans, enable communication with your coach or gym, process payments and subscriptions, and send important account-related notifications."
-        },
-        {
-          "heading": "Sharing Your Information",
-          "body": "We share your data with your coach or the gym you're enrolled with (if any), and trusted service providers we rely on to run the app (such as Stripe for payments and Google Gemini for AI Coach analysis). We do not sell your personal data. We do share device identifiers with our advertising partners, as described in the Advertising section below."
-        },
-        {
-          "heading": "Advertising",
-          "body": "The app displays ads served by Google AdMob. Google and its partners may use your device's advertising identifier, your IP address (to estimate a coarse location), and data about how you interact with the app and with ads — to serve ads, measure their performance, and prevent fraud. On iOS we ask for your permission through the App Tracking Transparency prompt before the advertising identifier is used; if you decline, the app keeps working in full with non-personalised ads. Users in the European Economic Area are shown a consent form before any ad loads. You can review how Google uses this data at policies.google.com/technologies/partner-sites"
-        },
-        {
-          "heading": "Data Security",
-          "body": "We use reasonable technical and organizational measures to protect your data from unauthorized access, loss, or misuse. That said, no method of transmission over the internet is 100% secure."
-        },
-        {
-          "heading": "Data Retention and Deletion",
-          "body": "We keep your account data (profile, workouts and plans, weight and measurements, step totals and health readings) for as long as your account is active, because the app needs it to show your progress and let your coach follow it. We do not delete inactive accounts automatically; your data stays until you delete your account or ask us to. Your location is read on your device only, to check that you are inside your gym, and is never stored or sent to our servers. Group notifications sent by your gym are removed from the history automatically after 30 days. We never store payment card numbers (Stripe processes them); records of subscriptions and payments may be kept after your account is deleted for as long as accounting and tax obligations require. When you delete your account inside the app (Settings → Account → Delete account), we immediately delete your profile, all data linked to it, your gym membership link and your sign-in account. If you can't sign in, email us from your registered address and we will delete it within 30 days at most. The service providers we use (such as Google Firebase) may keep technical logs and backups for a limited period under their own policies before they are permanently erased."
-        },
-        {
-          "heading": "Your Rights",
-          "body": "You can request access to your data, correct it, export it, or delete your account entirely at any time. See our Account Deletion page for full details."
-        },
-        {
-          "heading": "Children's Privacy",
-          "body": "The app is not directed at children under 16, and we do not knowingly collect data from this age group."
-        },
-        {
-          "heading": "Changes to This Policy",
-          "body": "We may update this policy from time to time. We'll notify you of any material changes through the app or by email."
-        },
-        {
-          "heading": "Contact Us",
-          "body": "For any privacy-related question, reach out via the email address at the bottom of this page."
-        }
-      ]
-    },
     "terms": {
       "metaTitle": "Terms of Use — NEXUS",
       "metaDescription": "The terms and conditions governing the use of the NEXUS app and services.",
@@ -304,7 +294,7 @@
         },
         {
           "heading": "Subscriptions & Payments",
-          "body": "Some features require a paid subscription processed through Stripe. Subscriptions renew automatically unless canceled before the end of the current billing cycle. Refunds are at the discretion of your gym or coach unless otherwise stated."
+          "body": "Some features require a paid subscription processed through Stripe. Each payment covers its own period only. Subscriptions do not renew automatically, and nothing is charged automatically. Refunds are at the discretion of your gym or coach unless otherwise stated."
         },
         {
           "heading": "Acceptable Use",
@@ -365,7 +355,7 @@
       "steps": [
         {
           "title": "From within the app",
-          "body": "Open the NEXUS app → Settings → Account → Delete Account → confirm the deletion. Your data is removed within minutes."
+          "body": "Open the NEXUS app → Profile → Settings → Delete account, then confirm the deletion."
         },
         {
           "title": "If you can't access your account",
@@ -376,7 +366,7 @@
       "dataRemoved": "Your profile, workout and nutrition plans, progress and measurement history, messages and conversations, and any photos you've uploaded.",
       "dataRetainedTitle": "What may be retained",
       "dataRetained": "Billing and payment records may be kept for an additional period to comply with accounting and tax obligations, even after account deletion.",
-      "timeframe": "Deletion requests are processed within 30 business days at most."
+      "timeframe": "Deletion requests are processed within 30 days at most."
     }
   },
   "footer": {
@@ -393,8 +383,7 @@
         "about": "About",
         "contact": "Contact",
         "faq": "FAQ",
-        "support": "Support",
-        "gallery": "App Gallery"
+        "support": "Support"
       },
       "legal": {
         "title": "Legal",
@@ -405,5 +394,9 @@
     },
     "storeLabel": "Download the App",
     "copyright": "© {year} NEXUS. All rights reserved."
+  },
+  "stores": {
+    "appStore": "Download on App Store",
+    "googlePlay": "Get it on Google Play"
   }
 }

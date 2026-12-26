@@ -4,11 +4,11 @@ import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
-import { Button } from "@/components/ui/Button";
 import { LangToggle } from "@/components/ui/LangToggle";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 import { Logo } from "@/components/ui/Logo";
 import { Link } from "@/i18n/navigation";
+import { APP_STORE_URL } from "@/lib/site";
 import { cx } from "@/lib/utils";
 
 export function Navbar() {
@@ -35,7 +35,7 @@ export function Navbar() {
     { href: "/#audience", label: t("links.audience") },
     { href: "/#how-it-works", label: t("links.howItWorks") },
     { href: "/#faq", label: t("links.faq") },
-    { href: "/gallery", label: t("links.gallery") },
+    { href: "/support", label: t("links.support") },
   ];
 
   return (
@@ -71,7 +71,12 @@ export function Navbar() {
         <div className="hidden items-center gap-3 lg:flex">
           <LangToggle />
           <ThemeToggle />
-          <Button size="md">{t("cta")}</Button>
+          <a
+            href={APP_STORE_URL}
+            className="rounded-btn bg-blue px-6 py-3 text-sm font-semibold text-white transition hover:brightness-110"
+          >
+            {t("cta")}
+          </a>
         </div>
 
         <div className="flex items-center gap-2 lg:hidden">
@@ -127,9 +132,12 @@ export function Navbar() {
               <div className="mt-4 flex items-center gap-3">
                 <LangToggle />
               </div>
-              <Button size="lg" className="mt-2 w-full" onClick={() => setOpen(false)}>
+              <a
+                href={APP_STORE_URL}
+                className="mt-2 w-full rounded-btn bg-blue px-8 py-4 text-center font-semibold text-white"
+              >
                 {t("cta")}
-              </Button>
+              </a>
             </nav>
           </motion.div>
         )}

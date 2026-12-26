@@ -1,23 +1,21 @@
+/* Same palette as the app. */
 :root {
-  --ink: #1c1c1e;
-  --ink-2: #3a3a3c;
-  --muted: #6e6e73;
-  --bg: #f5f5f7;
+  --ink: #252b5c;
+  --ink-2: #3f4573;
+  --muted: #62678a;
+  --bg: #f8f9fc;
   --card: #ffffff;
-  --line: #e5e5ea;
-  --blue: #007aff;
-  --blue-dark: #0a84ff;
-  --black: #000000;
-  --gradient: linear-gradient(135deg, #007aff 0%, #0a84ff 45%, #1c1c1e 120%);
+  --line: #e4e6f0;
+  --blue: #4f46e5;
+  --gradient: linear-gradient(135deg, #4f46e5 0%, #4338ca 45%, #252b5c 110%);
 }
 
 .dark {
-  --ink: #f5f5f7;
-  --ink-2: #e5e5ea;
-  --muted: #9a9aa0;
-  --bg: #000000;
-  --card: #1c1c1e;
-  --line: #2c2c2e;
-  --blue: #0a84ff;
-  --blue-dark: #0a84ff;
+  --ink: #f3f4fb;
+  --ink-2: #d5d8ea;
+  --muted: #a0a5c4;
+  --bg: #0f1226;
+  --card: #1a1e3a;
+  --line: #2c3157;
+  --blue: #6366f1;
 }

@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
-import { Apple, PlayCircle } from "lucide-react";
+import { StoreButtons } from "@/components/ui/StoreButtons";
 import { fadeUp, staggerContainer, viewportOnce } from "@/lib/motion";
 
 export function CTABand() {
@@ -27,19 +27,8 @@ export function CTABand() {
         <motion.p variants={fadeUp} className="mt-4 text-lg text-white/80">
           {t("subtitle")}
         </motion.p>
-        <motion.div variants={fadeUp} className="mt-9 flex flex-wrap items-center justify-center gap-4">
-          <a
-            href={process.env.NEXT_PUBLIC_APP_STORE_URL ?? "#"}
-            className="flex items-center gap-2 rounded-btn bg-white px-5 py-3 text-sm font-semibold text-ink transition-transform hover:-translate-y-0.5"
-          >
-            <Apple size={18} /> {t("appStore")}
-          </a>
-          <a
-            href={process.env.NEXT_PUBLIC_GOOGLE_PLAY_URL ?? "#"}
-            className="flex items-center gap-2 rounded-btn border border-white/40 px-5 py-3 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
-          >
-            <PlayCircle size={18} /> {t("googlePlay")}
-          </a>
+        <motion.div variants={fadeUp} className="mt-9">
+          <StoreButtons tone="onBrand" className="justify-center" />
         </motion.div>
       </motion.div>
     </section>

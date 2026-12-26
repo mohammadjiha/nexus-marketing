@@ -2,8 +2,9 @@
 
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
-import { Apple, PlayCircle, Play, Sparkles, Watch, Star, MousePointerClick } from "lucide-react";
-import { Button } from "@/components/ui/Button";
+import { Sparkles, MousePointerClick } from "lucide-react";
+import { StoreButtons } from "@/components/ui/StoreButtons";
+import { Link } from "@/i18n/navigation";
 import { PhoneMockup } from "@/components/visuals/PhoneMockup";
 import { fadeUp, staggerContainer } from "@/lib/motion";
 
@@ -46,29 +47,14 @@ export function Hero() {
             {t("subtitle")}
           </motion.p>
 
-          <motion.div variants={fadeUp} className="mt-8 flex flex-wrap items-center gap-4">
-            <Button size="lg">{t("ctaPrimary")}</Button>
-            <button className="flex items-center gap-2 text-sm font-semibold text-ink transition-colors hover:text-blue">
-              <span className="flex h-11 w-11 items-center justify-center rounded-full border border-line">
-                <Play size={16} fill="currentColor" />
-              </span>
-              {t("ctaSecondary")}
-            </button>
-          </motion.div>
-
           <motion.div variants={fadeUp} className="mt-8 flex flex-wrap items-center gap-3">
-            <a
-              href={process.env.NEXT_PUBLIC_APP_STORE_URL ?? "#"}
-              className="flex items-center gap-2 rounded-btn border border-line px-4 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-blue hover:text-blue"
+            <StoreButtons tone="primary" />
+            <Link
+              href="/#features"
+              className="inline-flex items-center rounded-btn border border-line px-6 py-3.5 text-sm font-bold text-ink transition-colors hover:border-blue hover:text-blue"
             >
-              <Apple size={18} /> {t("appStore")}
-            </a>
-            <a
-              href={process.env.NEXT_PUBLIC_GOOGLE_PLAY_URL ?? "#"}
-              className="flex items-center gap-2 rounded-btn border border-line px-4 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-blue hover:text-blue"
-            >
-              <PlayCircle size={18} /> {t("googlePlay")}
-            </a>
+              {t("ctaSecondary")}
+            </Link>
           </motion.div>
 
           <motion.div
@@ -77,10 +63,6 @@ export function Hero() {
           >
             <span className="text-sm font-semibold text-ink-2">{t("stats.diet")}</span>
             <span className="text-sm font-semibold text-ink-2">{t("stats.exercises")}</span>
-            <span className="flex items-center gap-1 text-sm font-semibold text-ink-2">
-              <Star size={14} className="fill-current text-blue" />
-              {t("stats.rating")}
-            </span>
           </motion.div>
         </div>
 
@@ -101,32 +83,6 @@ export function Hero() {
               {t("tryHint")}
             </motion.p>
           </div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: [0, -12, 0] }}
-            transition={{
-              opacity: { duration: 0.6, delay: 1 },
-              y: { duration: 4, repeat: Infinity, ease: "easeInOut", delay: 1.2 },
-            }}
-            className="glass absolute start-0 top-10 hidden items-center gap-2 rounded-pill px-4 py-2.5 shadow-lift sm:flex"
-          >
-            <Sparkles size={14} className="text-blue" />
-            <span className="text-xs font-semibold text-ink">{t("badge1")}</span>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: [0, -12, 0] }}
-            transition={{
-              opacity: { duration: 0.6, delay: 1.3 },
-              y: { duration: 4.5, repeat: Infinity, ease: "easeInOut", delay: 1.6 },
-            }}
-            className="glass absolute end-0 bottom-16 hidden items-center gap-2 rounded-pill px-4 py-2.5 shadow-lift sm:flex"
-          >
-            <Watch size={14} className="text-blue" />
-            <span className="text-xs font-semibold text-ink">{t("badge2")}</span>
-          </motion.div>
         </motion.div>
       </motion.div>
     </section>

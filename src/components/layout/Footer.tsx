@@ -1,11 +1,12 @@
-import { useTranslations } from "next-intl";
-import { Apple, PlayCircle, Instagram, Twitter, Linkedin } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
 import { Logo } from "@/components/ui/Logo";
+import { StoreButtons } from "@/components/ui/StoreButtons";
 import { Link } from "@/i18n/navigation";
 
 export function Footer() {
   const t = useTranslations("footer");
   const nav = useTranslations("nav");
+  const locale = useLocale();
   const year = new Date().getFullYear();
 
   const columns = [
@@ -24,13 +25,11 @@ export function Footer() {
         { label: t("columns.company.contact"), href: "/#contact" },
         { label: t("columns.company.faq"), href: "/#faq" },
         { label: t("columns.company.support"), href: "/support" },
-        { label: t("columns.company.gallery"), href: "/gallery" },
       ],
     },
     {
       title: t("columns.legal.title"),
       items: [
-        { label: t("columns.legal.privacy"), href: "/privacy" },
         { label: t("columns.legal.terms"), href: "/terms" },
         { label: t("columns.legal.deleteAccount"), href: "/delete-account" },
       ],
@@ -47,35 +46,23 @@ export function Footer() {
               {nav("brand")}
             </Link>
             <p className="mt-4 max-w-xs text-sm text-muted">{t("tagline")}</p>
-            <div className="mt-6 flex items-center gap-3">
-              <a
-                href="#"
-                aria-label="Instagram"
-                className="flex h-9 w-9 items-center justify-center rounded-pill border border-line text-ink-2 transition-colors hover:border-blue hover:text-blue"
-              >
-                <Instagram size={16} />
-              </a>
-              <a
-                href="#"
-                aria-label="Twitter"
-                className="flex h-9 w-9 items-center justify-center rounded-pill border border-line text-ink-2 transition-colors hover:border-blue hover:text-blue"
-              >
-                <Twitter size={16} />
-              </a>
-              <a
-                href="#"
-                aria-label="LinkedIn"
-                className="flex h-9 w-9 items-center justify-center rounded-pill border border-line text-ink-2 transition-colors hover:border-blue hover:text-blue"
-              >
-                <Linkedin size={16} />
-              </a>
-            </div>
           </div>
 
           {columns.map((col) => (
             <div key={col.title}>
               <h4 className="text-sm font-bold text-ink">{col.title}</h4>
               <ul className="mt-4 space-y-3">
+                {col.title === t("columns.legal.title") && (
+                  <li>
+                    {/* One page holds both languages, so it takes no locale prefix. */}
+                    <a
+                      href={locale === "en" ? "/privacy#en" : "/privacy"}
+                      className="text-sm text-muted transition-colors hover:text-blue"
+                    >
+                      {t("columns.legal.privacy")}
+                    </a>
+                  </li>
+                )}
                 {col.items.map((item) => (
                   <li key={item.label}>
                     <Link
@@ -95,20 +82,7 @@ export function Footer() {
           <span className="text-xs font-semibold uppercase tracking-wide text-muted">
             {t("storeLabel")}
           </span>
-          <div className="flex flex-wrap gap-3">
-            <a
-              href={process.env.NEXT_PUBLIC_APP_STORE_URL ?? "#"}
-              className="flex items-center gap-2 rounded-btn border border-line px-4 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-blue hover:text-blue"
-            >
-              <Apple size={18} /> App Store
-            </a>
-            <a
-              href={process.env.NEXT_PUBLIC_GOOGLE_PLAY_URL ?? "#"}
-              className="flex items-center gap-2 rounded-btn border border-line px-4 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-blue hover:text-blue"
-            >
-              <PlayCircle size={18} /> Google Play
-            </a>
-          </div>
+          <StoreButtons tone="outline" />
         </div>
 
         <div className="mt-12 border-t border-line pt-6 text-xs text-muted">
